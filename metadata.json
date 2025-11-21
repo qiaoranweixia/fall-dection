@@ -1,0 +1,7 @@
+{
+  "name": "GuardianSafe Web",
+  "description": "专为老年用户设计的基于Web的跌倒检测和紧急响应应用程序。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
